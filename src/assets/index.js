@@ -32,6 +32,7 @@ import aiChatbox from "./company/aiChatbox.png";
 import emp from "./company/emp.png";
 import interview from "./company/interview.png";
 import doc_to_ppt from "./company/doc_to_ppt.png";
+import image from "../assets/image.png";
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -73,4 +74,5 @@ export {
   emp,
   interview,
   doc_to_ppt,
+  image
 };

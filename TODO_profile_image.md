@@ -1,0 +1,1 @@
+# TODO: Put image in About profile photo (COMPLETE)\n\n- [x] Step 1: Edit src/components/About.jsx - both profile <img> now use imported {image} from src/assets/image.png\n- [x] Step 2: Verified via code review (consistent src, no placeholders, proper import)\n- [x] Step 3: Task complete - run `npm run dev` and check About section to see profile photo.

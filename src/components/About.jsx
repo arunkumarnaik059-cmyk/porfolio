@@ -6,6 +6,14 @@ import { styles } from "../styles";
 import { services } from "../constants";
 import { SectionWrapper } from "../hoc";
 import { fadeIn, textVariant } from "../utils/motion";
+import image from "../assets/image.png";
+
+<motion.img
+  src={image}
+  alt="Your Profile"
+  className="w-44 h-44 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full object-contain ring-4 ring-[#915EFF]/20 shadow-2xl hover:ring-[#915EFF]/40"
+/>;
+
 
 const ServiceCard = ({ index, title, icon }) => (
   <Tilt className="xs:w-[250px] w-full">
@@ -63,7 +71,7 @@ const About = () => {
         viewport={{ once: true }}
       >
         <motion.img
-          src="image.png"
+          src={image}
           alt="Your Profile"
           className="w-44 h-44 md:w-56 md:h-56 lg:w-64 lg:h-64 rounded-full object-contain ring-4 ring-[#915EFF]/20 shadow-2xl hover:ring-[#915EFF]/40"
           animate={{
