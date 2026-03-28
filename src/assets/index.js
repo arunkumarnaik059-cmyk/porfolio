@@ -30,7 +30,7 @@ import codelayer from "./company/codelayer.png";
 import nitLogo from "./company/nitLogo.png";
 import aiChatbox from "./company/aiChatbox.png";
 import emp from "./company/emp.png";
-import Interview from "./company/Interview.png";
+import Interview from "./company/interview.png";
 import doc_to_ppt from "./company/doc_to_ppt.png";
 
 import carrent from "./carrent.png";
