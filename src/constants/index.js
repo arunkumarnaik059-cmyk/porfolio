@@ -27,7 +27,7 @@ import {
   threejs,
   aiChatbox,
   emp,
-  Interview,
+  interview,
   doc_to_ppt,
 } from "../assets";
 
@@ -290,7 +290,7 @@ const internships = [
   {
     title: "Mock Interview AI Agent",
     company_name: "Personal Project",
-    icon: Interview,
+    icon: interview,
     iconBg: "#383E56",
     date: "Dec 2025",
     points: [
